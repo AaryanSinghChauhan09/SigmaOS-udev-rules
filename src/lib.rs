@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-udev-rules — SigmaOS udev-rules component inspired by Linux Mint / Omarchy / Arch Linux.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-udev-rules — SigmaOS udev-rules component SigmaOS-native component
 //!
 //! udev/sysctl/sysusers/tmpfiles-style rule file: match+action tokens, fail-fast validation, deterministic render.
 //! Principles: single responsibility, fail-fast, defensive programming,
