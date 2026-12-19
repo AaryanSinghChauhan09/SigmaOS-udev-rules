@@ -1,6 +1,6 @@
 ---
 name: sigmaos-udev-rules-maintenance
-description: Maintain SigmaOS-udev-rules (system): SigmaOS SigmaOS-udev-rules component
+description: "Maintain SigmaOS-udev-rules (system): SigmaOS SigmaOS-udev-rules component"
 ---
 
 # SigmaOS-udev-rules Maintenance & Parity Skill
