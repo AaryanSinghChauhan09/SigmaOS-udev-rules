@@ -1,10 +1,21 @@
-// Integration test for SigmaOS-udev-rules
-// Verifies the crate builds and links as a dependency.
-#![allow(unused_imports)]
+// SPDX-License-Identifier: GPL-3.0-or-later
+#![forbid(unsafe_code)]
 
-use sigmaos_udev_rules as _;
+use sigmaos_udev_rules::RuleFile;
 
 #[test]
-fn crate_links_and_runs() {
-    assert_eq!(2 + 2, 4);
+fn rule_file_parse_and_render_roundtrip() {
+    // Arrange
+    let line = "SUBSYSTEM==\"block\", KERNEL==\"sd*\", MODE=\"0660\"\n";
+
+    // Act
+    let rf = RuleFile::parse(line).expect("parse udev rule file");
+
+    // Assert
+    assert_eq!(rf.len(), 1);
+    let rendered = rf.render();
+    assert!(
+        rendered.contains("SUBSYSTEM == block"),
+        "rendered={rendered}"
+    );
 }
