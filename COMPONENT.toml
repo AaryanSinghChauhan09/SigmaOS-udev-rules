@@ -3,7 +3,7 @@ name = "SigmaOS-udev-rules"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "SigmaOS SigmaOS-udev-rules component"
+description = "SigmaOS-udev-rules — CLI over udev/sysctl-style rule files"
 upstream = []
 
 [contract]
