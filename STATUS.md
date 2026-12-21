@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS SigmaOS-udev-rules component
+- **Description:** SigmaOS-udev-rules — CLI over udev/sysctl-style rule files
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-udev-rules` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
