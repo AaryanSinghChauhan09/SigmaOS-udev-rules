@@ -4,7 +4,7 @@ SigmaOS-udev-rules — CLI over udev/sysctl-style rule files.
 
 ## Overview
 
-`SigmaOS-udev-rules` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-udev-rules` — SigmaOS-udev-rules — CLI over udev/sysctl-style rule files. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
