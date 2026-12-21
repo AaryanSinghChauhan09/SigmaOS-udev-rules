@@ -7,7 +7,7 @@ description = "SigmaOS-udev-rules — CLI over udev/sysctl-style rule files"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-udev-rules"]
 depends_on = []
 
 [maturity]
