@@ -4,7 +4,7 @@ SigmaOS-udev-rules — CLI over udev/sysctl-style rule files
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-udev-rules`
 - **Maturity:** Implemented
 - **Language:** rust
 
