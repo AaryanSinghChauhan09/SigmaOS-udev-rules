@@ -1,6 +1,6 @@
 # SigmaOS-udev-rules Component Wiki
 
-SigmaOS-udev-rules — CLI over udev/sysctl-style rule files
+CLI over udev/sysctl-style rule files
 
 ## Component contract
 

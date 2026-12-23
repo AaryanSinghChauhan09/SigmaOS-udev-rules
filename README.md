@@ -1,6 +1,6 @@
 # SigmaOS-udev-rules
 
-- **Description:** SigmaOS-udev-rules — CLI over udev/sysctl-style rule files
+- **Description:** CLI over udev/sysctl-style rule files
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~513 non-empty LOC
 - **Tests:** `tests/` present
