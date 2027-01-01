@@ -89,7 +89,7 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: CLI over udev/sysctl-style rule files
- CLI over udev/sysctl-style rule files
+ SigmaOS component: CLI over udev/sysctl-style rule files
 CTL
 
 PKG_DESC="$(sed -n 's/^Description: //p' "${STAGE}/DEBIAN/control" | head -1)"
