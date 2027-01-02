@@ -1,6 +1,7 @@
 ## SigmaOS-udev-rules
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-udev-rules — Development Plan
 - [Regression-matrix](Regression-matrix.md) — SigmaOS-SigmaOS-udev-rules — Regression Matrix
 - [SIGMAOS-UDEV-RULES_Wiki](SIGMAOS-UDEV-RULES_Wiki.md) — SigmaOS-SigmaOS-udev-rules Component Wiki
 - [udev-rules_Wiki](udev-rules_Wiki.md) — SigmaOS-udev-rules Component Wiki
