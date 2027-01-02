@@ -1,0 +1,1 @@
+**SigmaOS-udev-rules** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-udev-rules) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-udev-rules/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
